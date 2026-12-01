@@ -2,27 +2,26 @@
   "[dart]": {
     "editor.formatOnSave": true,
     "editor.formatOnType": true,
-    "editor.rulers": [80],
     "editor.selectionHighlight": false,
     "editor.suggest.snippetsPreventQuickSuggestions": false,
     "editor.suggestSelection": "first",
     "editor.tabCompletion": "onlySnippets",
-    "editor.wordBasedSuggestions": "off",
+    "editor.wordBasedSuggestions": "off"
   },
   "[dart][python]": {
-    "editor.wordBasedSuggestions": "off",
+    "editor.wordBasedSuggestions": "off"
   },
   "[html]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[javascript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[json]": {
-    "editor.defaultFormatter": "vscode.json-language-features",
+    "editor.defaultFormatter": "vscode.json-language-features"
   },
   "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[markdown]": {
     "diffEditor.ignoreTrimWhitespace": false,
@@ -30,25 +29,25 @@
     "editor.quickSuggestions": {
       "comments": "off",
       "other": "off",
-      "strings": "off",
+      "strings": "off"
     },
     "editor.unicodeHighlight.ambiguousCharacters": false,
     "editor.unicodeHighlight.invisibleCharacters": false,
-    "editor.wordWrap": "on",
+    "editor.wordWrap": "on"
   },
   "[python]": {
     "editor.formatOnType": true,
     "editor.wordBasedSuggestions": "off",
-    "gitlens.codeLens.symbolScopes": ["!Module"],
+    "gitlens.codeLens.symbolScopes": [
+      "!Module"
+    ]
   },
   "[typescript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[typescriptreact]": {
-    "editor.defaultFormatter": "vscode.typescript-language-features",
+    "editor.defaultFormatter": "vscode.typescript-language-features"
   },
-  "dart.debugExternalPackageLibraries": true,
-  "dart.debugSdkLibraries": true,
   "diffEditor.ignoreTrimWhitespace": false,
   "editor.accessibilitySupport": "off",
   "editor.formatOnSave": true,
@@ -59,46 +58,35 @@
   "editor.wordWrap": "on",
   "explorer.compactFolders": false,
   "extensions.ignoreRecommendations": true,
-  "files.associations": {
-    "*.asm": "gbz80",
-  },
   "files.autoSave": "afterDelay",
   "files.autoSaveDelay": 100,
   "files.exclude": {
     "**/.classpath": true,
     "**/.factorypath": true,
     "**/.project": true,
-    "**/.settings": true,
+    "**/.settings": true
   },
   "git.autofetch": true,
   "git.confirmSync": false,
-  "github.copilot.nextEditSuggestions.enabled": true,
+  "github.copilot.nextEditSuggestions.enabled": false,
   "github.copilot.selectedCompletionModel": "",
   "githubPullRequests.pullBranch": "never",
   "gitlens.advanced.messages": {
-    "suppressLineUncommittedWarning": true,
+    "suppressLineUncommittedWarning": true
   },
   "gitlens.views.branches.branches.layout": "list",
-  "godotTools.editorPath.godot4": "Godot",
-  "godotTools.lsp.autoReconnect.attempts": 5,
-  "godotTools.lsp.serverPort": 6005,
-  "liveServer.settings.ChromeDebuggingAttachment": false,
-  "liveServer.settings.CustomBrowser": "chrome",
-  "liveServer.settings.donotShowInfoMsg": true,
-  "makefile.configureOnOpen": true,
   "notebook.cellToolbarLocation": {
     "default": "right",
-    "jupyter-notebook": "left",
+    "jupyter-notebook": "left"
   },
   "scm.compactFolders": false,
   "security.workspace.trust.untrustedFiles": "open",
   "terminal.external.osxExec": "/System/Applications/Utilities/Terminal.app",
-  "workbench.colorTheme": "Catppuccin Mocha",
   "workbench.editorAssociations": {
     "*.ipynb": "jupyter-notebook",
     "*.pdf": "default",
+    "git-rebase-todo": "default"
   },
-  "workbench.startupEditor": "none",
   "workbench.tips.enabled": false,
   "json.schemaDownload.trustedDomains": {
     "https://schemastore.azurewebsites.net/": true,
@@ -107,14 +95,36 @@
     "https://json.schemastore.org/": true,
     "https://json-schema.org/": true,
     "https://esm.sh/gh/catppuccin/vscode%40catppuccin-vsc-v3.18.1/packages/catppuccin-vsc/schemas/customUIColors.schema.json": true,
-    "https://esm.sh/gh/catppuccin/vscode%40catppuccin-vsc-v3.18.1/packages/catppuccin-vsc/schemas/colorOverrides.schema.json": true,
+    "https://esm.sh/gh/catppuccin/vscode%40catppuccin-vsc-v3.18.1/packages/catppuccin-vsc/schemas/colorOverrides.schema.json": true
   },
-  "workbench.layoutControl.enabled": false,
-  "chat.agentsControl.enabled": false,
+  "chat.agentsControl.enabled": "compact",
   "workbench.navigationControl.enabled": false,
-  "window.commandCenter": false,
   "editor.codeActionsOnSave": {
     "source.fixAll": "always",
-    "source.fixAll.eslint": "always",
+    "source.fixAll.eslint": "always"
   },
+  "update.showReleaseNotes": false,
+  "testing.resultsView.layout": "treeLeft",
+  "git.replaceTagsWhenPull": true,
+  "github.copilot.chat.agentDebugLog.fileLogging.enabled": true,
+  "chat.tools.urls.autoApprove": {
+    "https://code.visualstudio.com": true,
+    "https://github.com/microsoft/vscode/wiki/*": true
+  },
+  "claudeCode.preferredLocation": "panel",
+  "chat.viewSessions.orientation": "stacked",
+  "window.commandCenter": false,
+  "window.density.editorTabHeight": "compact",
+  "atlascode.bitbucket.enabled": false,
+  "claudeCode.hideOnboarding": true,
+  "editor.stickyScroll.enabled": false,
+  "editor.renderControlCharacters": false,
+  "inlineChat.affordance": "editor",
+  "debug.breakpointsView.presentation": "tree",
+  "github.copilot.enable": {
+    "dart": true
+  },
+  "workbench.startupEditor": "none",
+  "diffEditor.renderSideBySide": true,
+  "diffEditor.useInlineViewWhenSpaceIsLimited": true
 }
